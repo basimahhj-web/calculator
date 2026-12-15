@@ -8,4 +8,17 @@ def divide(a,b):
   if b==0:
     return"Error:Cannot divide by zero"
   return a/b
-def main
+def main():
+    while True:
+        print("n---Calculator---")
+        print("1.Add(+)")
+        print("2.substract(+)")
+        print("3.multiply(x)")
+        print("4.divide(/)")
+        print("5.Exit")
+        
+      
+              
+             
+             
+        
